@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="AteliApp.Application/AteliApp.Application.csproj" />
+  <Project Path="AteliApp.Infrastructure/AteliApp.Infrastructure.csproj" />
+  <Project Path="AteliApp/AteliApp.csproj" />
+  <Project Path="Domain/AteliApp.Domain.csproj" />
+</Solution>
